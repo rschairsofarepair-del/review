@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RS Chair Sofa Repair — Review Generator</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tabler-icons/2.44.0/iconfont/tabler-icons.min.css">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap');
+
+  :root{
+    --bg:#14171A;
+    --panel:#1E2328;
+    --panel-2:#242A31;
+    --amber:#F5A623;
+    --steel:#4FA8D8;
+    --text:#E8E6E1;
+    --muted:#8B9096;
+    --border:#33383F;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:520px;margin:0 auto;padding:0 0 60px;}
+
+  .header{padding:28px 20px 20px;border-bottom:1px solid var(--border);}
+  .brand-row{display:flex;align-items:center;gap:12px;}
+  .brand-mark{
+    width:44px;height:44px;border-radius:6px;
+    background:var(--amber);
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Oswald',sans-serif;font-weight:700;font-size:18px;color:#1a1300;
+    flex-shrink:0;
+  }
+  .brand-name{font-family:'Oswald',sans-serif;font-weight:600;font-size:20px;letter-spacing:0.3px;margin:0;}
+  .brand-sub{color:var(--muted);font-size:12.5px;margin:2px 0 0;letter-spacing:0.4px;text-transform:uppercase;}
+
+  .tag-row{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap;}
+  .tag{
+    font-size:11.5px;color:var(--steel);border:1px solid #2B4657;
+    background:#182831;padding:4px 10px;border-radius:4px;
+    font-family:'JetBrains Mono',monospace;letter-spacing:0.3px;
+  }
+
+  .section{padding:24px 20px;}
+  .ticket{background:var(--panel);border:1px solid var(--border);border-radius:8px;overflow:hidden;}
+  .ticket-strip{
+    display:flex;justify-content:space-between;align-items:center;
+    padding:12px 16px;background:var(--panel-2);
+    border-bottom:1px dashed var(--border);
+    font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--muted);
+  }
+  .ticket-strip b{color:var(--amber);font-weight:600;}
+  .ticket-body{padding:20px 18px 18px;min-height:120px;display:flex;align-items:center;}
+  .review-text{font-size:15.5px;line-height:1.65;color:var(--text);margin:0;}
+  .placeholder{color:var(--muted);font-size:14px;text-align:center;width:100%;}
+
+  .btn-row{display:flex;flex-direction:column;gap:10px;margin-top:18px;}
+  button{
+    font-family:'Inter',sans-serif;font-weight:600;font-size:15px;
+    border-radius:6px;padding:13px 16px;cursor:pointer;
+    border:1px solid transparent;display:flex;align-items:center;justify-content:center;gap:8px;
+    transition:transform 0.08s ease, opacity 0.15s ease;
+  }
+  button:active{transform:scale(0.98);}
+
+  .btn-primary{background:var(--amber);color:#1a1300;}
+  .btn-primary:disabled{background:#3a3327;color:#6b6252;cursor:not-allowed;}
+
+  .btn-secondary{background:transparent;border:1px solid var(--steel);color:var(--steel);}
+  .btn-secondary:disabled{border-color:var(--border);color:var(--muted);cursor:not-allowed;}
+
+  .copied-flag{
+    text-align:center;font-size:12.5px;color:#7BC67E;
+    height:16px;margin-top:8px;font-family:'JetBrains Mono',monospace;
+    opacity:0;transition:opacity 0.2s ease;
+  }
+  .copied-flag.show{opacity:1;}
+
+  .stat-row{display:flex;gap:10px;margin-top:22px;}
+  .stat-card{flex:1;background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:12px 14px;}
+  .stat-num{font-family:'JetBrains Mono',monospace;font-size:19px;font-weight:600;color:var(--amber);}
+  .stat-label{font-size:11px;color:var(--muted);margin-top:3px;text-transform:uppercase;letter-spacing:0.4px;}
+
+  .howto{margin-top:24px;padding-top:20px;border-top:1px solid var(--border);}
+  .howto h3{font-family:'Oswald',sans-serif;font-size:14px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:0.6px;margin:0 0 12px;}
+  .step{display:flex;gap:12px;margin-bottom:12px;font-size:13.5px;color:var(--text);align-items:flex-start;}
+  .step-num{
+    width:20px;height:20px;border-radius:50%;background:var(--panel-2);border:1px solid var(--border);
+    display:flex;align-items:center;justify-content:center;font-size:11px;font-family:'JetBrains Mono',monospace;
+    color:var(--amber);flex-shrink:0;margin-top:1px;
+  }
+  .step p{margin:0;color:var(--muted);line-height:1.5;}
+  .footer-note{margin-top:20px;font-size:11.5px;color:var(--muted);line-height:1.6;text-align:center;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="header">
+    <div class="brand-row">
+      <div class="brand-mark">RS</div>
+      <div>
+        <p class="brand-name">RS Chair Sofa Repair</p>
+        <p class="brand-sub">Doorstep Repair · Govindpuri & Delhi NCR</p>
+      </div>
+    </div>
+    <div class="tag-row">
+      <span class="tag">OFFICE CHAIRS</span>
+      <span class="tag">SOFA REPAIR</span>
+      <span class="tag">GAS SPRING</span>
+      <span class="tag">GOVINDPURI</span>
+    </div>
+  </div>
+
+  <div class="section">
+
+    <div class="ticket">
+      <div class="ticket-strip">
+        <span>REVIEW TICKET <b id="ticket-no">#RS-000000</b></span>
+        <span id="ticket-status">UNASSIGNED</span>
+      </div>
+      <div class="ticket-body" id="ticket-body">
+        <p class="placeholder">Tap "Generate my review" below to get your unique review text.</p>
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <button class="btn-primary" id="genBtn"><i class="ti ti-refresh"></i>Generate my review</button>
+      <button class="btn-secondary" id="copyBtn" disabled><i class="ti ti-copy"></i>Copy review text</button>
+      <button class="btn-primary" id="postBtn" style="background:var(--steel);color:#06202e;" disabled><i class="ti ti-external-link"></i>Post it on Google ⭐</button>
+    </div>
+    <div class="copied-flag" id="copiedFlag">Copied! Now paste it in the Google review box.</div>
+
+    <div class="stat-row">
+      <div class="stat-card">
+        <div class="stat-num" id="usedCount">0</div>
+        <div class="stat-label">Reviews given out</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" id="remainingCount">8000</div>
+        <div class="stat-label">Unique variants left</div>
+      </div>
+    </div>
+
+    <div class="howto">
+      <h3>How this works</h3>
+      <div class="step">
+        <div class="step-num">1</div>
+        <p>Tap "Generate my review" to get an auto-generated unique review.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <p>Tap "Copy review text" then "Post it on Google".</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <p>Paste the copied text and click Submit!</p>
+      </div>
+    </div>
+
+    <p class="footer-note">Every customer gets a unique combination automatically so Google never flags it as duplicate.</p>
+  </div>
+
+</div>
+
+<script>
+// Correct Permanent Google Review Link
+const GMB_LINK = "https://search.google.com/local/writereview?placeid=ChIJaSLcjr6gqiURBgVTnVc1jBQ";
+
+const openers = [
+"Had my office chair fixed by RS Chair Sofa Repair near Govindpuri Kalkaji and the experience was excellent.",
+"Called RS Chair Sofa Repair for a broken hydraulic wheel and gas spring, they sorted it out quickly.",
+"Our office furniture needed urgent repair and RS Chair Sofa Repair in Govindpuri handled it perfectly.",
+"I was skeptical about doorstep chair repair in Delhi NCR but RS Chair Sofa Repair proved me wrong.",
+"Booked a repair for executive office chairs and the whole process was super smooth.",
+"My revolving chair stopped working properly and RS Chair Sofa Repair fixed it the same day.",
+"Needed sofa repair & upholstery work at home and RS Chair Sofa Repair came right on time.",
+"Our office had multiple broken chairs and RS Chair Sofa Repair repaired them all in one visit.",
+"The gas lift cylinder on my chair failed and RS Chair Sofa Repair replaced it without any hassle.",
+"Reached out to RS Chair Sofa Repair for a squeaky chair base and they solved it in no time."
+];
+
+const details = [
+"The hydraulic wheels were replaced and the office chair feels brand new now.",
+"They fixed the gas lift, wheels and tilting mechanism, all working perfectly.",
+"The technician was skilled and repaired the sofa cushioning and leatherette upholstery neatly.",
+"They carried all necessary tools and genuine spare parts needed for doorstep home service.",
+"The team checked the chair thoroughly and fixed both height adjustment cylinder and base.",
+"They replaced the worn out hydraulic gas spring in under an hour at a fair price.",
+"The repair work included wheel replacement and full servicing of the revolving chair.",
+"Everything from armrests, gas lift mechanism to wheels was checked properly."
+];
+
+const closers = [
+"Affordable pricing and doorstep service across Govindpuri and Delhi NCR, highly recommended!",
+"Great service for office setups and home furniture, pricing was very reasonable.",
+"Doorstep service in Delhi NCR made it super convenient, and the repair cost was honest.",
+"Perfect for office chairs and sofa set repair, budget friendly and reliable team.",
+"Best shop near Govindpuri Kalkaji area for quick chair and sofa restoration.",
+"Reasonably priced doorstep repair service, will definitely call RS Chair Sofa Repair again."
+];
+
+const TOTAL = openers.length * details.length * closers.length;
+const STORAGE_KEY = "rs_review_used_indices";
+
+let currentReview = null;
+
+function getUsedSet(){
+  try {
+    const data = localStorage.getItem(STORAGE_KEY);
+    return data ? new Set(JSON.parse(data)) : new Set();
+  } catch(e) { return new Set(); }
+}
+
+function saveUsedSet(set){
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(set))); } catch(e){}
+}
+
+function refreshStats(usedCount){
+  document.getElementById('usedCount').textContent = usedCount;
+  document.getElementById('remainingCount').textContent = Math.max(TOTAL - usedCount, 0);
+}
+
+function generateReview(){
+  const used = getUsedSet();
+
+  if(used.size >= TOTAL){
+    used.clear();
+    saveUsedSet(used);
+  }
+
+  let idx = Math.floor(Math.random() * TOTAL);
+  let tries = 0;
+  while(used.has(idx) && tries < 100){
+    idx = Math.floor(Math.random() * TOTAL);
+    tries++;
+  }
+
+  used.add(idx);
+  saveUsedSet(used);
+
+  const a = idx % openers.length;
+  const b = Math.floor(idx / openers.length) % details.length;
+  const c = Math.floor(idx / (openers.length * details.length)) % closers.length;
+
+  currentReview = openers[a] + " " + details[b] + " " + closers[c];
+
+  document.getElementById('ticket-body').innerHTML = '<p class="review-text"></p>';
+  document.getElementById('ticket-body').querySelector('.review-text').textContent = currentReview;
+  document.getElementById('ticket-no').textContent = '#RS-' + String(100000 + idx).slice(0,6);
+  document.getElementById('ticket-status').textContent = 'READY';
+
+  document.getElementById('copyBtn').disabled = false;
+  document.getElementById('postBtn').disabled = false;
+
+  refreshStats(used.size);
+}
+
+document.getElementById('genBtn').addEventListener('click', generateReview);
+
+document.getElementById('copyBtn').addEventListener('click', async ()=>{
+  if(!currentReview) return;
+  try {
+    await navigator.clipboard.writeText(currentReview);
+  } catch(e) {
+    const ta = document.createElement('textarea');
+    ta.value = currentReview;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    document.body.removeChild(ta);
+  }
+  const flag = document.getElementById('copiedFlag');
+  flag.classList.add('show');
+  setTimeout(()=>flag.classList.remove('show'), 2500);
+});
+
+document.getElementById('postBtn').addEventListener('click', ()=>{
+  window.open(GMB_LINK, '_blank');
+});
+
+// Initial Stats Load
+refreshStats(getUsedSet().size);
+</script>
+</body>
+</html>
